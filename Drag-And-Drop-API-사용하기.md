@@ -1,4 +1,5 @@
-유튜브()랑 https://chill-bi.com/posts/react-drag-and-drop-list-2 이 사이트를 참고했다.
+유튜브(https://www.youtube.com/watch?v=C22hQKE_32c) 랑    
+https://chill-bi.com/posts/react-drag-and-drop-list-2 이 사이트를 참고했다.
 
 # 놓을 아이템에는..
 ## draggable
