@@ -19,3 +19,4 @@
 - [class아닌 className](https://github.com/pieisland/PuzzleMaker/wiki/class%EA%B0%80-%EC%95%84%EB%8B%88%EB%9D%BC-className...%3F)
 - [Random하게 하기](https://github.com/pieisland/PuzzleMaker/wiki/Random%ED%95%98%EA%B2%8C-%ED%95%9C%EB%8B%A4%EB%8A%94-%EA%B1%B4..)
 - [Webpack 말썽](https://github.com/pieisland/PuzzleMaker/wiki/webpack-%EB%A7%90%EC%8D%BD)
+- [background position은 생각과 다르다](https://github.com/pieisland/PuzzleMaker/wiki/background-position%EC%9D%80-%EC%83%9D%EA%B0%81%EA%B3%BC-%EB%8B%A4%EB%A5%B4%EB%8B%A4)
