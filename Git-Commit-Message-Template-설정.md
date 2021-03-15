@@ -13,6 +13,10 @@ https://junwoo45.github.io/2020-02-06-commit_template/
 3. `git config --global commit.template .gitmessage.txt`로 설정해준다.
 4. git commit을 하면 해당 template가 나온다.
 
+이제 보니까 말이야. global로 하면서 .gitmessage라고만 하니까 프로젝트를 만들때마다   
+그 위치에서 만들어줘야 문제가 없었던 것 같아.   
+그래서 다른 걸 찾아보니까 ~/.gitmessage 이렇게 하는데, ~/ 경로에다가 만들어두면 된다는 그런 이야기 아닌가 싶어.
+
 
 현재 사용하는 템플릿이다. 인터넷에 정리 되어있는 걸 그대로 사용중이다. 
 ```
